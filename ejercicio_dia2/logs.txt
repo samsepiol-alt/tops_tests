@@ -1,0 +1,2 @@
+ea295bc feat: agregar funcionalidad y estructura minima a la app
+7b4735d Commit inicial con archivos de base
