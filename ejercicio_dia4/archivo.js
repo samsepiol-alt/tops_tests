@@ -1,2 +1,2 @@
-console.log("alguna cosa");
-
+//comentario en la cosa
+console.log("otra cosa");
