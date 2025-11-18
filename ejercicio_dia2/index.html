@@ -1,14 +1,44 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TEST APP</title>
+    <title>Task Manager Pro</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <h1>THIS IS A SIMPLE TEST WEB APP</h1>
+    <div class="container">
+        <h1>📋 Task Manager</h1>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number" id="totalTasks">0</div>
+                <div class="stat-label">Total</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="completedTasks">0</div>
+                <div class="stat-label">Completadas</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="pendingTasks">0</div>
+                <div class="stat-label">Pendientes</div>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Escribe una nueva tarea...">
+            <button onclick="addTask()">Agregar</button>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" onclick="filterTasks('all')">Todas</button>
+            <button class="filter-btn" onclick="filterTasks('pending')">Pendientes</button>
+            <button class="filter-btn" onclick="filterTasks('completed')">Completadas</button>
+        </div>
+
+        <div class="tasks-list" id="tasksList"></div>
+    </div>
+
 <script src="assets/js/script.js"></script>
 </body>
 </html>
