@@ -1,0 +1,17 @@
+  main
+* test/practica-remotos
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+  remotes/origin/test/practica-remotos
+b005a04 agregar testfile
+a6d2305 CHORE: Eliminar contenido aleatoriamente porque si
+04707f9 FEAT: agregar un monton de funcionalides con IA para hacer un MVP de un tasklist
+13c7530 chore: agregar LOGS
+ea295bc feat: agregar funcionalidad y estructura minima a la app
+7b4735d Commit inicial con archivos de base
+* b005a04 agregar testfile
+* a6d2305 CHORE: Eliminar contenido aleatoriamente porque si
+* 04707f9 FEAT: agregar un monton de funcionalides con IA para hacer un MVP de un tasklist
+* 13c7530 chore: agregar LOGS
+* ea295bc feat: agregar funcionalidad y estructura minima a la app
+* 7b4735d Commit inicial con archivos de base
