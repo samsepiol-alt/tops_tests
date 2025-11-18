@@ -33,17 +33,6 @@
             updateStats();
         }
 
-        // Función para renderizar tareas
-        function renderTasks() {
-            const tasksList = document.getElementById('tasksList');
-            
-            // Filtrar tareas según el filtro actual
-            let filteredTasks = tasks;
-            if (currentFilter === 'completed') {
-                filteredTasks = tasks.filter(task => task.completed);
-            } else if (currentFilter === 'pending') {
-                filteredTasks = tasks.filter(task => !task.completed);
-            }
 
             // Si no hay tareas
             if (filteredTasks.length === 0) {
